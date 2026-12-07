@@ -1,0 +1,711 @@
+{
+  "id": "2017-1",
+  "year": 2017,
+  "exam": "英语一",
+  "source": "structured-kaoyan-english",
+  "sections": [
+    {
+      "kind": "cloze",
+      "title": "Section I Use of English",
+      "instructions": "Directions:\nRead the following text. Choose the best word(s) for each numbered blank and mark\nA, B, C or D on the ANSWER SHEET. (10 points)",
+      "score": 10,
+      "blocks": [
+        {
+          "subtype": "cloze",
+          "title": null,
+          "passage": "Could a hug a day keep the doctor away? The answer may be a resounding\n“yes!” {{1}} helping you feel close and {{2}} to people you care about, it\nturns out that hugs can bring a {{3}} of health benefits to your body and mind.\nBelieve it or not, a warm embrace might even help you {{4}} getting sick this\nwinter.\n\nIn a recent study {{5}} over 400 healthy adults, researchers from Carnegie\nMellon University in Pennsylvania examined the effects of perceived social\nsupport and the receipt of hugs {{6}} the participants’ susceptibility to\ndeveloping the common cold after being {{7}} to the virus. People who\nperceived greater social support were less likely to come {{8}} with a cold, and\nthe researchers {{9}} that the stress-reducing effects of hugging {{10}} about\n32 percent of that beneficial effect. {{11}} among those who got a cold, the ones\nwho felt greater social support and received more frequent hugs had less\nsevere {{12}} .\n\n“Hugging protects people who are under stress from the {{13}} risk for\ncolds that’s usually {{14}} with stress,” notes Sheldon Cohen, a professor of\npsychology at Carnegie. Hugging “is a marker of intimacy and helps {{15}} the\nfeeling that others are there to help {{16}} difficulty.”\n\nSome experts {{17}} the stress-reducing, health-related benefits of hugging\nto the release of oxytocin, often called “the bonding hormone” {{18}} it\npromotes attachment in relationships, including that between mothers and their\nnewborn babies. Oxytocin is made primarily in the central lower part of the brain,\nand some of it is released into the bloodstream. But some of it {{19}} in the brain,\nwhere it {{20}} mood, behavior and physiology.",
+          "options": null,
+          "questions": [
+            {
+              "number": 1,
+              "stem": null,
+              "options": {
+                "A": "Unlike",
+                "B": "Besides",
+                "C": "Despite",
+                "D": "Throughout"
+              },
+              "answer": "B",
+              "score": 0.5
+            },
+            {
+              "number": 2,
+              "stem": null,
+              "options": {
+                "A": "connected",
+                "B": "restricted",
+                "C": "equal",
+                "D": "inferior"
+              },
+              "answer": "A",
+              "score": 0.5
+            },
+            {
+              "number": 3,
+              "stem": null,
+              "options": {
+                "A": "choice",
+                "B": "view",
+                "C": "lesson",
+                "D": "host"
+              },
+              "answer": "D",
+              "score": 0.5
+            },
+            {
+              "number": 4,
+              "stem": null,
+              "options": {
+                "A": "recall",
+                "B": "forget",
+                "C": "avoid",
+                "D": "keep"
+              },
+              "answer": "C",
+              "score": 0.5
+            },
+            {
+              "number": 5,
+              "stem": null,
+              "options": {
+                "A": "collecting",
+                "B": "involving",
+                "C": "guiding",
+                "D": "affecting"
+              },
+              "answer": "B",
+              "score": 0.5
+            },
+            {
+              "number": 6,
+              "stem": null,
+              "options": {
+                "A": "of",
+                "B": "in",
+                "C": "at",
+                "D": "on"
+              },
+              "answer": "D",
+              "score": 0.5
+            },
+            {
+              "number": 7,
+              "stem": null,
+              "options": {
+                "A": "devoted",
+                "B": "exposed",
+                "C": "lost",
+                "D": "attracted"
+              },
+              "answer": "B",
+              "score": 0.5
+            },
+            {
+              "number": 8,
+              "stem": null,
+              "options": {
+                "A": "across",
+                "B": "along",
+                "C": "down",
+                "D": "out"
+              },
+              "answer": "C",
+              "score": 0.5
+            },
+            {
+              "number": 9,
+              "stem": null,
+              "options": {
+                "A": "calculated",
+                "B": "denied",
+                "C": "doubted",
+                "D": "imagined"
+              },
+              "answer": "A",
+              "score": 0.5
+            },
+            {
+              "number": 10,
+              "stem": null,
+              "options": {
+                "A": "served",
+                "B": "required",
+                "C": "restored",
+                "D": "explained"
+              },
+              "answer": "D",
+              "score": 0.5
+            },
+            {
+              "number": 11,
+              "stem": null,
+              "options": {
+                "A": "Even",
+                "B": "Still",
+                "C": "Rather",
+                "D": "Thus"
+              },
+              "answer": "A",
+              "score": 0.5
+            },
+            {
+              "number": 12,
+              "stem": null,
+              "options": {
+                "A": "defeats",
+                "B": "symptoms",
+                "C": "tests",
+                "D": "errors"
+              },
+              "answer": "B",
+              "score": 0.5
+            },
+            {
+              "number": 13,
+              "stem": null,
+              "options": {
+                "A": "minimized",
+                "B": "highlighted",
+                "C": "controlled",
+                "D": "increased"
+              },
+              "answer": "D",
+              "score": 0.5
+            },
+            {
+              "number": 14,
+              "stem": null,
+              "options": {
+                "A": "equipped",
+                "B": "associated",
+                "C": "presented",
+                "D": "compared"
+              },
+              "answer": "B",
+              "score": 0.5
+            },
+            {
+              "number": 15,
+              "stem": null,
+              "options": {
+                "A": "assess",
+                "B": "moderate",
+                "C": "generate",
+                "D": "record"
+              },
+              "answer": "C",
+              "score": 0.5
+            },
+            {
+              "number": 16,
+              "stem": null,
+              "options": {
+                "A": "in the face of",
+                "B": "in the form of",
+                "C": "in the way of",
+                "D": "in the name of"
+              },
+              "answer": "A",
+              "score": 0.5
+            },
+            {
+              "number": 17,
+              "stem": null,
+              "options": {
+                "A": "transfer",
+                "B": "commit",
+                "C": "attribute",
+                "D": "return"
+              },
+              "answer": "C",
+              "score": 0.5
+            },
+            {
+              "number": 18,
+              "stem": null,
+              "options": {
+                "A": "because",
+                "B": "unless",
+                "C": "though",
+                "D": "until"
+              },
+              "answer": "A",
+              "score": 0.5
+            },
+            {
+              "number": 19,
+              "stem": null,
+              "options": {
+                "A": "emerges",
+                "B": "vanishes",
+                "C": "remains",
+                "D": "decreases"
+              },
+              "answer": "C",
+              "score": 0.5
+            },
+            {
+              "number": 20,
+              "stem": null,
+              "options": {
+                "A": "experiences",
+                "B": "combines",
+                "C": "justifies",
+                "D": "influences"
+              },
+              "answer": "D",
+              "score": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "Section II Reading Comprehension — Part A",
+      "instructions": "Part A\nDirections:\nRead the following four texts. Answer the questions below each text by choosing\nA, B, C or D. Mark your answers on the ANSWER SHEET. (40 points)",
+      "score": 40,
+      "blocks": [
+        {
+          "subtype": "reading",
+          "title": "Text 1",
+          "passage": "First two hours, now three hours – this is how far in advance authorities are\nrecommending people show up to catch a domestic flight, at least at some major U.S.\nairports with increasingly massive security lines.\n\nAmericans are willing to tolerate time-consuming security procedures in return\nfor increased safety. The crash of EgyptAir Flight 804, which terrorists may have\ndowned over the Mediterranean Sea, provides another tragic reminder of why. But\ndemanding too much of air travelers or providing too little security in return\nundermines public support for the process. And it should: Wasted time is a drag on\nAmericans’ economic and private lives, not to mention infuriating.\n\nLast year, the Transportation Security Administration (TSA) found in a secret\ncheck that undercover investigators were able to sneak weapons – both fake and\nreal – past airport security nearly every time they tried. Enhanced security\nmeasures since then, combined with a rise in airline travel due to the improving\neconomy and low oil prices, have resulted in long waits at major airports such as\nChicago’s O’Hare International. It is not yet clear how much more effective airline\nsecurity has become – but the lines are obvious.\n\nPart of the issue is that the government did not anticipate the steep increase in\nairline travel, so the TSA is now rushing to get new screeners on the line. Part of the\nissue is that airports have only so much room for screening lanes. Another factor\nmay be that more people are trying to overpack their carry-on bags to avoid checked-\nbaggage fees, though the airlines strongly dispute this.\n\nThere is one step the TSA could take that would not require remodeling airports\nor rushing to hire: Enroll more people in the PreCheck program. PreCheck is\nsupposed to be a win-win for travelers and the TSA. Passengers who pass a\nbackground check are eligible to use expedited screening lanes. This allows the TSA\nto focus on travelers who are higher risk, saving time for everyone involved. The\nTSA wants to enroll 25 million people in PreCheck.\n\nIt has not gotten anywhere close to that, and one big reason is sticker shock:\nPassengers must pay $85 every five years to process their background checks.\nSince the beginning, this price tag has been PreCheck’s fatal flaw. Upcoming\nreforms might bring the price to a more reasonable level. But Congress should\nlook into doing so directly, by helping to finance PreCheck enrollment or to cut\ncosts in other ways.\n\nThe TSA cannot continue diverting resources into underused PreCheck lanes\nwhile most of the traveling public suffers in unnecessary lines. It is long past time to\nmake the program work.",
+          "options": null,
+          "questions": [
+            {
+              "number": 21,
+              "stem": "The crash of EgyptAir Flight 804 is mentioned to",
+              "options": {
+                "A": "explain American’s tolerance of current security checks.",
+                "B": "stress the urgency to strengthen security worldwide.",
+                "C": "highlight the necessity of upgrading major U.S. airports.",
+                "D": "emphasize the importance of privacy protection."
+              },
+              "answer": "A"
+            },
+            {
+              "number": 22,
+              "stem": "Which of the following contributes to long waits at major airports?",
+              "options": {
+                "A": "New restrictions on carry-on bags.",
+                "B": "The declining efficiency of the TSA.",
+                "C": "An increase in the number of travelers.",
+                "D": "Frequent unexpected secret checks."
+              },
+              "answer": "C"
+            },
+            {
+              "number": 23,
+              "stem": "The word “expedited” (Line 4, Para. 5) is closest in meaning to",
+              "options": {
+                "A": "quieter.",
+                "B": "cheaper.",
+                "C": "wider.",
+                "D": "faster."
+              },
+              "answer": "D"
+            },
+            {
+              "number": 24,
+              "stem": "One problem with the PreCheck program is",
+              "options": {
+                "A": "a dramatic reduction of its scale.",
+                "B": "its wrongly-directed implementation.",
+                "C": "the government’s reluctance to back it.",
+                "D": "an unreasonable price for enrollment."
+              },
+              "answer": "D"
+            },
+            {
+              "number": 25,
+              "stem": "Which of the following would be the best title for the text?",
+              "options": {
+                "A": "Less Screening for More Safety",
+                "B": "PreCheck – a Belated Solution",
+                "C": "Getting Stuck in Security Lines",
+                "D": "Underused PreCheck Lanes"
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "subtype": "reading",
+          "title": "Text 2",
+          "passage": "“ The ancient Hawaiians were astronomers,” wrote Queen Liliuokalani,\nHawaii’s last reigning monarch, in 1897. Star watchers were among the most\nesteemed members of Hawaiian society. Sadly, all is not well with astronomy in\nHawaii today. Protests have erupted over construction of the Thirty Meter\nTelescope (TMT), a giant observatory that promises to revolutionize humanity’s\nview of the cosmos.\n\nAt issue is the TMT’s planned location on Mauna Kea, a dormant volcano\nworshiped by some Hawaiians as the piko, that connects the Hawaiian Islands to\nthe heavens. But Mauna Kea is also home to some of the world’s most powerful\ntelescopes. Rested in the Pacific Ocean, Mauna Kea’s peak rises above the bulk of\nour planet’s dense atmosphere, where conditions allow telescopes to obtain\nimages of unsurpassed clarity.\n\nOpposition to telescopes on Mauna Kea is nothing new. A small but vocal\ngroup of Hawaiians and environmentalists have long viewed their presence as\ndisrespect for sacred land and a painful reminder of the occupation of what was\nonce a sovereign nation.\n\nSome blame for the current controversy belongs to astronomers. In their\neagerness to build bigger telescopes, they forgot that science is not the only way\nof understanding the world. They did not always prioritize the protection of\nMauna Kea’s fragile ecosystems or its holiness to the island’s inhabitants. Hawaiian\nculture is not a relic of the past; it is a living culture undergoing a renaissance today.\n\nYet science has a cultural history, too, with roots going back to the dawn of\ncivilization. The same curiosity to find what lies beyond the horizon that first\nbrought early Polynesians to Hawaii’s shores inspires astronomers today to\nexplore the heavens. Calls to disassemble all telescopes on Mauna Kea or to ban\nfuture development there ignore the reality that astronomy and Hawaiian culture\nboth seek to answer big questions about who we are, where we come from and\nwhere we are going. Perhaps that is why we explore the starry skies, as if\nanswering a primal calling to know ourselves and our true ancestral homes.\n\nThe astronomy community is making compromises to change its use of\nMauna Kea. The TMT site was chosen to minimize the telescope’s visibility\naround the island and to avoid archaeological and environmental impact. To limit\nthe number of telescopes on Mauna Kea, old ones will be removed at the end of their\nlifetimes and their sites returned to a natural state. There is no reason why everyone\ncannot be welcomed on Mauna Kea to embrace their cultural heritage and to study\nthe stars.",
+          "options": null,
+          "questions": [
+            {
+              "number": 26,
+              "stem": "Queen Liliuokalani’s remark in Paragraph 1 indicates",
+              "options": {
+                "A": "her conservative view on the historical role of astronomy.",
+                "B": "the importance of astronomy in ancient Hawaiian society.",
+                "C": "the regrettable decline of astronomy in ancient times.",
+                "D": "her appreciation of star watchers’ feats in her time."
+              },
+              "answer": "B"
+            },
+            {
+              "number": 27,
+              "stem": "Mauna Kea is deemed as an ideal astronomical site due to",
+              "options": {
+                "A": "its geographical features.",
+                "B": "its protective surroundings.",
+                "C": "its religious implications.",
+                "D": "its existing infrastructure."
+              },
+              "answer": "A"
+            },
+            {
+              "number": 28,
+              "stem": "The construction of the TMT is opposed by some locals partly because",
+              "options": {
+                "A": "it may risk ruining their intellectual life.",
+                "B": "it reminds them of a humiliating history.",
+                "C": "their culture will lose a chance of revival.",
+                "D": "they fear losing control of Mauna Kea."
+              },
+              "answer": "B"
+            },
+            {
+              "number": 29,
+              "stem": "It can be inferred from Paragraph 5 that progress in today’s astronomy",
+              "options": {
+                "A": "is fulfilling the dreams of ancient Hawaiians.",
+                "B": "helps spread Hawaiian culture across the world.",
+                "C": "may uncover the origin of Hawaiian culture.",
+                "D": "will eventually soften Hawaiians’ hostility."
+              },
+              "answer": "A"
+            },
+            {
+              "number": 30,
+              "stem": "The author’s attitude toward choosing Mauna Kea as the TMT site is one of",
+              "options": {
+                "A": "severe criticism.",
+                "B": "passive acceptance.",
+                "C": "slight hesitancy.",
+                "D": "full approval."
+              },
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "subtype": "reading",
+          "title": "Text 3",
+          "passage": "Robert F. Kennedy once said that a country’s GDP measures “everything\nexcept that which makes life worthwhile.” With Britain voting to leave the\nEuropean Union, and GDP already predicted to slow as a result, it is now a timely\nmoment to assess what he was referring to.\n\nThe question of GDP and its usefulness has annoyed policymakers for over\nhalf a century. Many argue that it is a flawed concept. It measures things that do\nnot matter and misses things that do. By most recent measures, the UK’s GDP has\nbeen the envy of the Western world, with record low unemployment and high\ngrowth figures. If everything was going so well, then why did over 17 million\npeople vote for Brexit, despite the warnings about what it could do to their\ncountry’s economic prospects?\n\nA recent annual study of countries and their ability to convert growth into\nwell-being sheds some light on that question. Across the 163 countries\nmeasured, the UK is one of the poorest performers in ensuring that economic growth\nis translated into meaningful improvements for its citizens. Rather than just\nfocusing on GDP, over 40 different sets of criteria from health, education and civil\nsociety engagement have been measured to get a more rounded assessment of\nhow countries are performing.\n\nWhile all of these countries face their own challenges, there are a number of\nconsistent themes. Yes, there has been a budding economic recovery since the 2008\nglobal crash, but in key indicators in areas such as health and education, major\neconomies have continued to decline. Yet this isn’t the case with all countries. Some\nrelatively poor European countries have seen huge improvements across measures\nincluding civil society, income equality and the environment.\n\nThis is a lesson that rich countries can learn: When GDP is no longer\nregarded as the sole measure of a country’s success, the world looks very different.\n\nSo, what Kennedy was referring to was that while GDP has been the most\ncommon method for measuring the economic activity of nations, as a measure, it\nis no longer enough. It does not include important factors such as environmental\nquality or education outcomes – all things that contribute to a person’s sense of\nwell-being.\n\nThe sharp hit to growth predicted around the world and in the UK could lead\nto a decline in the everyday services we depend on for our well-being and for\ngrowth. But policymakers who refocus efforts on improving well-being rather\nthan simply worrying about GDP figures could avoid the forecasted doom and\nmay even see progress.",
+          "options": null,
+          "questions": [
+            {
+              "number": 31,
+              "stem": "Robert F. Kennedy is cited because he",
+              "options": {
+                "A": "praised the UK for its GDP.",
+                "B": "identified GDP with happiness.",
+                "C": "misinterpreted the role of GDP.",
+                "D": "had a low opinion of GDP."
+              },
+              "answer": "D"
+            },
+            {
+              "number": 32,
+              "stem": "It can be inferred from Paragraph 2 that",
+              "options": {
+                "A": "the UK is reluctant to remold its economic pattern.",
+                "B": "GDP as the measure of success is widely defied in the UK.",
+                "C": "the UK will contribute less to the world economy.",
+                "D": "policymakers in the UK are paying less attention to GDP."
+              },
+              "answer": "B"
+            },
+            {
+              "number": 33,
+              "stem": "Which of the following is true about the recent annual study?",
+              "options": {
+                "A": "It is sponsored by 163 countries.",
+                "B": "It excludes GDP as an indicator.",
+                "C": "Its criteria are questionable.",
+                "D": "Its results are enlightening."
+              },
+              "answer": "D"
+            },
+            {
+              "number": 34,
+              "stem": "In the last two paragraphs, the author suggests that",
+              "options": {
+                "A": "the UK is preparing for an economic boom.",
+                "B": "high GDP foreshadows an economic decline.",
+                "C": "it is essential to consider factors beyond GDP.",
+                "D": "it requires caution to handle economic issues."
+              },
+              "answer": "C"
+            },
+            {
+              "number": 35,
+              "stem": "Which of the following is the best title for the text?",
+              "options": {
+                "A": "High GDP But Inadequate Well-being, a UK Lesson",
+                "B": "GDP Figures, a Window on Global Economic Health",
+                "C": "Robert F. Kennedy, a Terminator of GDP",
+                "D": "Brexit, the UK’s Gateway to Well-being"
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "subtype": "reading",
+          "title": "Text 4",
+          "passage": "In a rare unanimous ruling, the US Supreme Court has overturned the\ncorruption conviction of a former Virginia governor, Robert McDonnell. But it did\nso while holding its nose at the ethics of his conduct , which included accepting\ngifts such as a Rolex watch and a Ferrari automobile from a company seeking\naccess to government.\n\nThe high court’s decision said the judge in Mr. McDonnell’s trial failed to tell\na jury that it must look only at his “official acts,” or the former governor’s decisions\non “specific” and “unsettled” issues related to his duties.\n\nMerely helping a gift-giver gain access to other officials, unless done with\nclear intent to pressure those officials, is not corruption, the justices found.\n\nThe court did suggest that accepting favors in return for opening doors is\n“distasteful” and “nasty.” But under anti-bribery laws, proof must be made of\nconcrete benefits, such as approval of a contract or regulation. Simply arranging a\nmeeting, making a phone call, or hosting an event is not an “official act”.\n\nThe court’s ruling is legally sound in defining a kind of favoritism that is not\ncriminal. Elected leaders must be allowed to help supporters deal with\nbureaucratic problems without fear of prosecution for bribery. “The basic compact\nunderlying representative government,” wrote Chief Justice John Roberts for the\ncourt, “assumes that public officials will hear from their constituents and act on\ntheir concerns.”\n\nBut the ruling reinforces the need for citizens and their elected representatives,\nnot the courts, to ensure equality of access to government. Officials must not be\nallowed to play favorites in providing information or in arranging meetings\nsimply because an individual or group provides a campaign donation or a personal\ngift. This type of integrity requires well-enforced laws in government transparency,\nsuch as records of official meetings, rules on lobbying, and information about\neach elected leader’s source of wealth.\n\nFavoritism in official access can fan public perceptions of corruption. But it is\nnot always corruption. Rather officials must avoid double standards, or different\ntypes of access for average people and the wealthy. If connections can be\nbought, a basic premise of democratic society – that all are equal in treatment by\ngovernment – is undermined. Good governance rests on an understanding of the\ninherent worth of each individual.\n\nThe court’s ruling is a step forward in the struggle against both corruption and\nofficial favoritism.",
+          "options": null,
+          "questions": [
+            {
+              "number": 36,
+              "stem": "The underlined sentence (Para.1) most probably shows that the court",
+              "options": {
+                "A": "avoided defining the extent of McDonnell’s duties.",
+                "B": "made no compromise in convicting McDonnell.",
+                "C": "was contemptuous of McDonnell’s conduct.",
+                "D": "refused to comment on McDonnell’s ethics."
+              },
+              "answer": "C"
+            },
+            {
+              "number": 37,
+              "stem": "According to Paragraph 4, an official act is deemed corruptive only if it involves",
+              "options": {
+                "A": "leaking secrets intentionally.",
+                "B": "sizable gains in the form of gifts.",
+                "C": "concrete returns for gift-givers.",
+                "D": "breaking contracts officially."
+              },
+              "answer": "C"
+            },
+            {
+              "number": 38,
+              "stem": "The court’s ruling is based on the assumption that public officials are",
+              "options": {
+                "A": "justified in addressing the needs of their constituents.",
+                "B": "qualified to deal independently with bureaucratic issues.",
+                "C": "allowed to focus on the concerns of their supporters.",
+                "D": "exempt from conviction on the charge of favoritism."
+              },
+              "answer": "A"
+            },
+            {
+              "number": 39,
+              "stem": "Well-enforced laws in government transparency are needed to",
+              "options": {
+                "A": "awaken the conscience of officials.",
+                "B": "guarantee fair play in official access.",
+                "C": "allow for certain kinds of lobbying.",
+                "D": "inspire hopes in average people."
+              },
+              "answer": "B"
+            },
+            {
+              "number": 40,
+              "stem": "The author’s attitude toward the court’s ruling is",
+              "options": {
+                "A": "sarcastic.",
+                "B": "tolerant.",
+                "C": "skeptical.",
+                "D": "supportive."
+              },
+              "answer": "D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "new_type",
+      "title": "Section II Reading Comprehension — Part B",
+      "instructions": "Part B\nDirections:\nThe following paragraphs are given in a wrong order. For questions 41 -45, you\nare required to reorganize these paragraphs into a coherent text by choosing from\nthe list A—G and filling them into the numbered boxes. Paragraphs B and D have\nbeen correctly placed. Mark your answers on the ANSWER SHEET. (10 points)",
+      "score": 10,
+      "blocks": [
+        {
+          "subtype": "ordering",
+          "title": null,
+          "passage": null,
+          "options": {
+            "A": "The first published sketch, “A Dinner at Poplar Walk” brought tears to\nDickens’s eyes when he discovered it in the pages of The Monthly Magazine.\nFrom then on his sketches, which appeared under the pen name “Boz” in The\nEvening Chronicle, earned him a modest reputation.",
+            "B": "The runaway success of The Pickwick Papers, as it is generally known today,\nsecured Dickens’s fame. There were Pickwick coats and Pickwick cigars, and\nthe plump, spectacled hero, Samuel Pickwick, became a national figure.",
+            "C": "Soon after Sketches by Boz appeared, a publishing firm approached Dickens to\nwrite a story in monthly installments, as a backdrop for a series of woodcuts\nby the then-famous artist Robert Seymour, who had originated the idea for the\nstory. With characteristic confidence, Dickens successfully insisted that\nSeymour’s pictures illustrate his own story instead. After the first installment,\nDickens wrote to the artist and asked him to correct a drawing Dickens felt\nwas not faithful enough to his prose. Seymour made the change, went into his\nbackyard, and expressed his displeasure by committing suicide. Dickens and\nhis publishers simply pressed on with a new artist. The comic novel, The\nPosthumous Papers of the Pickwick Club, appeared serially in 1836 and 1837\nand was first published in book form in 1837.",
+            "D": "Charles Dickens is probably the best-known and, to many people, the greatest\nEnglish novelist of the 19th century. A moralist, satirist, and social reformer,\nDickens crafted complex plots and striking characters that capture the panorama\nof English society.",
+            "E": "Soon after his father’s release from prison, Dickens got a better job as errand\nboy in law offices. He taught himself shorthand to get an even better job later as\na court stenographer and as a reporter in Parliament. At the same time, Dickens,\nwho had a reporter’s eye for transcribing the life around him, especially anything\ncomic or odd, submitted short sketches to obscure magazines.",
+            "F": "Dickens was born in Portsmouth, on England’s southern coast. His father was\na clerk in the British Navy pay office – a respectable position, but with little\nsocial status. His paternal grandparents, a steward and a housekeeper,\npossessed even less status, having been servants, and Dickens later concealed\ntheir background.Dickens’s mother supposedly came from a more respectable\nfamily. Yet two years before Dickens’s birth, his mother’s father was caught\nstealing and fled to Europe, never to return. The family’s increasing poverty\nforced Dickens out of school at age 12 to work in Warren’s Blacking Warehouse,\na shoe-polish factory, where the other working boys mocked him as “the young\ngentleman.” His father was then imprisoned for debt. The humiliations of his\nfather’s imprisonment and his labor in the blacking factory formed Dickens’s\ngreatest wound and became his deepest secret. He could not confide them even\nto his wife, although they provide the unacknowledged foundation of his fiction.",
+            "G": "After Pickwick, Dickens plunged into a bleaker world. In Oliver Twist, he\ntraces an orphan’s progress from the workhouse to the criminal slums of\nLondon. Nicholas Nickleby, his next novel, combines the darkness of Oliver\nTwis t with th e sunlig ht of Pickwick. Th e popu lar ity of th ese novels\nconsolidated Dickens’ as a nationally and internationally celebrated man of\nletters."
+          },
+          "questions": [
+            {
+              "number": 41,
+              "stem": null,
+              "options": null,
+              "answer": "F",
+              "score": 2
+            },
+            {
+              "number": 42,
+              "stem": null,
+              "options": null,
+              "answer": "E",
+              "score": 2
+            },
+            {
+              "number": 43,
+              "stem": null,
+              "options": null,
+              "answer": "A",
+              "score": 2
+            },
+            {
+              "number": 44,
+              "stem": null,
+              "options": null,
+              "answer": "C",
+              "score": 2
+            },
+            {
+              "number": 45,
+              "stem": null,
+              "options": null,
+              "answer": "G",
+              "score": 2
+            }
+          ],
+          "order": [
+            {
+              "given": "D"
+            },
+            {
+              "number": 41
+            },
+            {
+              "number": 42
+            },
+            {
+              "number": 43
+            },
+            {
+              "number": 44
+            },
+            {
+              "given": "B"
+            },
+            {
+              "number": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "translation",
+      "title": "Section II Reading Comprehension — Part C",
+      "instructions": "Part C\nDirections:\nRead the following text carefully and then translate the underlined segments into\nChinese. Your translation should be written neatly on the ANSWER SHEET. (10\npoints)",
+      "score": 10,
+      "blocks": [
+        {
+          "subtype": "translation_sentences",
+          "title": null,
+          "passage": "The growth of the use of English as the world’s primary language for international communication has obviously been continuing for several decades. (46) <u>But even as the number of English speakers expands further there are signs that the global predominance of the language may fade within the foreseeable future.</u>\n\nComplex international, economic, technological and cultural changes could start to diminish the leading position of English as the language of the world market, and UK interests which enjoy advantage from the breadth of English usage would consequently face new pressures. Those realistic possibilities are highlighted in the study presented by David Graddol. (47) <u>His analysis should therefore end any self-contentedness among those who may believe that the global position of English is so stable that the young generations of the United Kingdom do not need additional language capabilities.</u>\n\nDavid Graddol concludes that monoglot English graduates face a bleak economic future as qualified multilingual youngsters from other countries are proving to have a competitive advantage over their British counterparts in global companies and organisations. Alongside that, (48) <u>many countries are introducing English into the primary-school curriculum but British schoolchildren and students do not appear to be gaining greater encouragement to achieve fluency in other languages .</u>\n\nIf left to themselves, such trends will diminish the relative strength of the English language in international education markets as the demand for educational resources in languages, such as Spanish, Arabic or Mandarin grows and international business process outsourcing in other languages such as Japanese, French and German, spreads.\n\n(49) <u>The changes identified by David Graddol all present clear and major challenges to the UK’s providers of English language teaching to people of other countries and to broader education business sectors.</u> The English language teaching sector directly earns nearly ￡1.3 billion for the UK in invisible exports and our other education related exports earn up to ￡10 billion a year more. As the international education market expands, the recent slowdown in the numbers of international students studying in the main English-speaking countries is likely to continue, especially if there are no effective strategic policies to prevent such slippage.\n\nThe anticipation of possible shifts in demand provided by this study is significant: (50) <u>It gives a basis to all organisations which seek to promote the learning and use of English, a basis for planning to meet the possibilities of what could be a very different operating environment.</u> That is a necessary and practical approach. In this as in much else, those who wish to influence the future must prepare for it.",
+          "options": null,
+          "questions": [
+            {
+              "number": 46,
+              "stem": "But even as the number of English speakers expands further there are signs that the global predominance of the language may fade within the foreseeable future.",
+              "options": null,
+              "answer": null,
+              "score": 2,
+              "reference": "尽管讲英语的人数在进一步增加，但有迹象显示这一语言的全球统治地位在可预见的未来可能会衰落。"
+            },
+            {
+              "number": 47,
+              "stem": "His analysis should therefore end any self-contentedness among those who may believe that the global position of English is so stable that the young generations of the United Kingdom do not need additional language capabilities.",
+              "options": null,
+              "answer": null,
+              "score": 2,
+              "reference": "因此，他的分析会让一些人再也无法自满，这些人或许认为英语的全球地位十分稳固，从而英国的年轻人无需额外的语言能力。"
+            },
+            {
+              "number": 48,
+              "stem": "many countries are introducing English into the primary-school curriculum but British schoolchildren and students do not appear to be gaining greater encouragement to achieve fluency in other languages .",
+              "options": null,
+              "answer": null,
+              "score": 2,
+              "reference": "许多国家都在把英语纳入小学课程，但英国的大、中、小学生却似乎没有得到更多的鼓励去熟练掌握其他语言。"
+            },
+            {
+              "number": 49,
+              "stem": "The changes identified by David Graddol all present clear and major challenges to the UK’s providers of English language teaching to people of other countries and to broader education business sectors.",
+              "options": null,
+              "answer": null,
+              "score": 2,
+              "reference": "大卫·格拉多尔所指出的这些变化都对向其他国家的人提供英语教学的英国个人和组织机构乃至更广泛的教育产业领域构成明确的、重大的挑战。"
+            },
+            {
+              "number": 50,
+              "stem": "It gives a basis to all organisations which seek to promote the learning and use of English, a basis for planning to meet the possibilities of what could be a very different operating environment.",
+              "options": null,
+              "answer": null,
+              "score": 2,
+              "reference": "它为旨在促进英语学习和使用的所有组织机构提供了一个基础，该基础用于规划应对由一种或许会很不一样的运作环境所带来的各种可能。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "writing",
+      "title": "Section III Writing — Part A",
+      "instructions": null,
+      "score": 10,
+      "blocks": [
+        {
+          "subtype": "writing",
+          "title": null,
+          "passage": null,
+          "options": null,
+          "questions": [
+            {
+              "number": 51,
+              "stem": "51. Directions:\nYou are to write an email to James Cook, a newly-arrived Australian professor,\nrecommending some tourist attractions in your city. Please give reasons for your\nrecommendation.\nYou should write neatly on the ANSWER SHEET.\nDo not sign your own name at the end of the email. Use “Li Ming” instead.\nDo not write the address. (10 points)",
+              "options": null,
+              "answer": null,
+              "score": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "writing",
+      "title": "Section III Writing — Part B",
+      "instructions": null,
+      "score": 20,
+      "blocks": [
+        {
+          "subtype": "writing",
+          "title": null,
+          "passage": null,
+          "options": null,
+          "questions": [
+            {
+              "number": 52,
+              "stem": "52. Directions:\nWrite an essay of 160-200 words based on the following pictures. In your\nessay, you should\n1） describe the pictures briefly,\n2） interpret the meaning, and\n3）give your comments.\nYou should write neatly on the ANSWER SHEET. (20 points)",
+              "options": null,
+              "answer": null,
+              "score": 20
+            }
+          ],
+          "images": [
+            "images/2017-1/2017-1-q52.jpg"
+          ]
+        }
+      ]
+    }
+  ]
+}

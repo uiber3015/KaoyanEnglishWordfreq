@@ -1,0 +1,528 @@
+{
+  "papers": 46,
+  "questions": 2252,
+  "spans": 9194,
+  "by_exam": {
+    "英语": 12,
+    "英语一": 17,
+    "英语二": 17
+  },
+  "by_year": {
+    "1998": [
+      "1998"
+    ],
+    "1999": [
+      "1999"
+    ],
+    "2000": [
+      "2000"
+    ],
+    "2001": [
+      "2001"
+    ],
+    "2002": [
+      "2002"
+    ],
+    "2003": [
+      "2003"
+    ],
+    "2004": [
+      "2004"
+    ],
+    "2005": [
+      "2005"
+    ],
+    "2006": [
+      "2006"
+    ],
+    "2007": [
+      "2007"
+    ],
+    "2008": [
+      "2008"
+    ],
+    "2009": [
+      "2009"
+    ],
+    "2010": [
+      "2010-1",
+      "2010-2"
+    ],
+    "2011": [
+      "2011-1",
+      "2011-2"
+    ],
+    "2012": [
+      "2012-1",
+      "2012-2"
+    ],
+    "2013": [
+      "2013-1",
+      "2013-2"
+    ],
+    "2014": [
+      "2014-1",
+      "2014-2"
+    ],
+    "2015": [
+      "2015-1",
+      "2015-2"
+    ],
+    "2016": [
+      "2016-1",
+      "2016-2"
+    ],
+    "2017": [
+      "2017-1",
+      "2017-2"
+    ],
+    "2018": [
+      "2018-1",
+      "2018-2"
+    ],
+    "2019": [
+      "2019-1",
+      "2019-2"
+    ],
+    "2020": [
+      "2020-1",
+      "2020-2"
+    ],
+    "2021": [
+      "2021-1",
+      "2021-2"
+    ],
+    "2022": [
+      "2022-1",
+      "2022-2"
+    ],
+    "2023": [
+      "2023-1",
+      "2023-2"
+    ],
+    "2024": [
+      "2024-1",
+      "2024-2"
+    ],
+    "2025": [
+      "2025-1",
+      "2025-2"
+    ],
+    "2026": [
+      "2026-1",
+      "2026-2"
+    ]
+  },
+  "by_kind": {
+    "cloze": {
+      "sections": 46,
+      "questions": 890
+    },
+    "reading": {
+      "sections": 46,
+      "questions": 920
+    },
+    "translation": {
+      "sections": 46,
+      "questions": 162
+    },
+    "writing": {
+      "sections": 83,
+      "questions": 85
+    },
+    "new_type": {
+      "sections": 39,
+      "questions": 195
+    }
+  },
+  "span_roles": [
+    "passage",
+    "stem",
+    "option",
+    "shared_option",
+    "prompt",
+    "instructions"
+  ],
+  "files": {
+    "papers": "papers/*.json",
+    "spans": "spans.jsonl",
+    "images": "papers/images/"
+  },
+  "notes": [
+    "1998-2009 每年一套，字段 exam 为英语。2010 起分成英语一和英语二。",
+    "papers 里是题目、选项、短答案。翻译题的中文参考译文在 reference。作文范文和逐题解析留在 sources，没有写进题目文本。",
+    "spans.jsonl 每行是一段可统计的英文。role 为 instructions 的是每套卷重复的答题说明。翻译划线句的 stem 与 passage 重叠时，overlaps_passage 为 true。",
+    "2026 两套来自 kaoyan-hub。大作文图中的中文标签和百分比来自 Echo 仓库的卷面转写。"
+  ],
+  "missing_images": [],
+  "list": [
+    {
+      "id": "1998",
+      "year": 1998,
+      "exam": "英语",
+      "file": "papers/1998.json",
+      "questions": 36,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "1999",
+      "year": 1999,
+      "exam": "英语",
+      "file": "papers/1999.json",
+      "questions": 36,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2000",
+      "year": 2000,
+      "exam": "英语",
+      "file": "papers/2000.json",
+      "questions": 36,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2001",
+      "year": 2001,
+      "exam": "英语",
+      "file": "papers/2001.json",
+      "questions": 46,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2002",
+      "year": 2002,
+      "exam": "英语",
+      "file": "papers/2002.json",
+      "questions": 46,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2003",
+      "year": 2003,
+      "exam": "英语",
+      "file": "papers/2003.json",
+      "questions": 46,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2004",
+      "year": 2004,
+      "exam": "英语",
+      "file": "papers/2004.json",
+      "questions": 46,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2005",
+      "year": 2005,
+      "exam": "英语",
+      "file": "papers/2005.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2006",
+      "year": 2006,
+      "exam": "英语",
+      "file": "papers/2006.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2007",
+      "year": 2007,
+      "exam": "英语",
+      "file": "papers/2007.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2008",
+      "year": 2008,
+      "exam": "英语",
+      "file": "papers/2008.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2009",
+      "year": 2009,
+      "exam": "英语",
+      "file": "papers/2009.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2010-1",
+      "year": 2010,
+      "exam": "英语一",
+      "file": "papers/2010-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2010-2",
+      "year": 2010,
+      "exam": "英语二",
+      "file": "papers/2010-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2011-1",
+      "year": 2011,
+      "exam": "英语一",
+      "file": "papers/2011-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2011-2",
+      "year": 2011,
+      "exam": "英语二",
+      "file": "papers/2011-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2012-1",
+      "year": 2012,
+      "exam": "英语一",
+      "file": "papers/2012-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2012-2",
+      "year": 2012,
+      "exam": "英语二",
+      "file": "papers/2012-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2013-1",
+      "year": 2013,
+      "exam": "英语一",
+      "file": "papers/2013-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2013-2",
+      "year": 2013,
+      "exam": "英语二",
+      "file": "papers/2013-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2014-1",
+      "year": 2014,
+      "exam": "英语一",
+      "file": "papers/2014-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2014-2",
+      "year": 2014,
+      "exam": "英语二",
+      "file": "papers/2014-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2015-1",
+      "year": 2015,
+      "exam": "英语一",
+      "file": "papers/2015-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2015-2",
+      "year": 2015,
+      "exam": "英语二",
+      "file": "papers/2015-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2016-1",
+      "year": 2016,
+      "exam": "英语一",
+      "file": "papers/2016-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2016-2",
+      "year": 2016,
+      "exam": "英语二",
+      "file": "papers/2016-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2017-1",
+      "year": 2017,
+      "exam": "英语一",
+      "file": "papers/2017-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2017-2",
+      "year": 2017,
+      "exam": "英语二",
+      "file": "papers/2017-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2018-1",
+      "year": 2018,
+      "exam": "英语一",
+      "file": "papers/2018-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2018-2",
+      "year": 2018,
+      "exam": "英语二",
+      "file": "papers/2018-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2019-1",
+      "year": 2019,
+      "exam": "英语一",
+      "file": "papers/2019-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2019-2",
+      "year": 2019,
+      "exam": "英语二",
+      "file": "papers/2019-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2020-1",
+      "year": 2020,
+      "exam": "英语一",
+      "file": "papers/2020-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2020-2",
+      "year": 2020,
+      "exam": "英语二",
+      "file": "papers/2020-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2021-1",
+      "year": 2021,
+      "exam": "英语一",
+      "file": "papers/2021-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2021-2",
+      "year": 2021,
+      "exam": "英语二",
+      "file": "papers/2021-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2022-1",
+      "year": 2022,
+      "exam": "英语一",
+      "file": "papers/2022-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2022-2",
+      "year": 2022,
+      "exam": "英语二",
+      "file": "papers/2022-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2023-1",
+      "year": 2023,
+      "exam": "英语一",
+      "file": "papers/2023-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2023-2",
+      "year": 2023,
+      "exam": "英语二",
+      "file": "papers/2023-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2024-1",
+      "year": 2024,
+      "exam": "英语一",
+      "file": "papers/2024-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2024-2",
+      "year": 2024,
+      "exam": "英语二",
+      "file": "papers/2024-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2025-1",
+      "year": 2025,
+      "exam": "英语一",
+      "file": "papers/2025-1.json",
+      "questions": 52,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2025-2",
+      "year": 2025,
+      "exam": "英语二",
+      "file": "papers/2025-2.json",
+      "questions": 48,
+      "source": "structured-kaoyan-english"
+    },
+    {
+      "id": "2026-1",
+      "year": 2026,
+      "exam": "英语一",
+      "file": "papers/2026-1.json",
+      "questions": 52,
+      "source": "kaoyan-hub"
+    },
+    {
+      "id": "2026-2",
+      "year": 2026,
+      "exam": "英语二",
+      "file": "papers/2026-2.json",
+      "questions": 48,
+      "source": "kaoyan-hub"
+    }
+  ]
+}

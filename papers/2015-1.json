@@ -1,0 +1,658 @@
+{
+  "id": "2015-1",
+  "year": 2015,
+  "exam": "英语一",
+  "source": "structured-kaoyan-english",
+  "sections": [
+    {
+      "kind": "cloze",
+      "title": "Section I Use of English",
+      "instructions": "Directions:\nRead the following text. Choose the best word(s) for each numbered blank and mark\nA, B, C or D on the ANSWER SHEET. (10 points)",
+      "score": 10,
+      "blocks": [
+        {
+          "subtype": "cloze",
+          "title": null,
+          "passage": "Though not biologically related, friends are as “related” as fourth cousins,\nsharing about 1% of genes. That is {{1}} a study, published from the University\nof California and Yale University in the Proceedings of the National Academy of\nSciences, has {{2}} .\n\nThe study is a genome-wide analysis conducted {{3}} 1,932 unique subjects\nwhich {{4}} pairs of unrelated friends and unrelated strangers. The same people\nwere used in both {{5}} .\n\nWhile 1% may seem {{6}} , it is not so to a geneticist. As James Fowler,\nprofessor of medical genetics at UC San Diego, says, “Most people do not even\n{{7}} their fourth cousins but somehow manage to select as friends the people\nwho {{8}} our kin.”\n\nThe study {{9}} found that the genes for smell were something shared in\nfriends but not genes for immunity. Why this similarity exists in smell genes is\ndifficult to explain, for now. {{10}} , as the team suggests, it draws us to similar\nenvironments but there is more {{11}} it. There could be many mechanisms\nworking together that {{12}} us in choosing genetically similar friends {{13}}\n“functional kinship” of being friends with {{14}} !\n\nOne of the remarkable findings of the study was that the similar genes seem\nto be evolving {{15}} than other genes. Studying this could help {{16}} why\nhuman evolution picked pace in the last 30,000 years, with social environment\nbeing a major {{17}} factor.\n\nThe findings do not simply explain people’s {{18}} to befriend those of\nsimilar {{19}} backgrounds, say the researchers. Though all the subjects were\ndrawn from a population of European extraction, care was taken to {{20}} that\nall subjects, friends and strangers, were taken from the same population.",
+          "options": null,
+          "questions": [
+            {
+              "number": 1,
+              "stem": null,
+              "options": {
+                "A": "when",
+                "B": "why",
+                "C": "how",
+                "D": "what"
+              },
+              "answer": "D"
+            },
+            {
+              "number": 2,
+              "stem": null,
+              "options": {
+                "A": "defended",
+                "B": "concluded",
+                "C": "withdrawn",
+                "D": "advised"
+              },
+              "answer": "B"
+            },
+            {
+              "number": 3,
+              "stem": null,
+              "options": {
+                "A": "for",
+                "B": "with",
+                "C": "on",
+                "D": "by"
+              },
+              "answer": "C"
+            },
+            {
+              "number": 4,
+              "stem": null,
+              "options": {
+                "A": "compared",
+                "B": "sought",
+                "C": "separated",
+                "D": "connected"
+              },
+              "answer": "A"
+            },
+            {
+              "number": 5,
+              "stem": null,
+              "options": {
+                "A": "tests",
+                "B": "objects",
+                "C": "samples",
+                "D": "examples"
+              },
+              "answer": "C"
+            },
+            {
+              "number": 6,
+              "stem": null,
+              "options": {
+                "A": "insignificant",
+                "B": "unexpected",
+                "C": "unreliable",
+                "D": "incredible"
+              },
+              "answer": "A"
+            },
+            {
+              "number": 7,
+              "stem": null,
+              "options": {
+                "A": "visit",
+                "B": "miss",
+                "C": "seek",
+                "D": "know"
+              },
+              "answer": "D"
+            },
+            {
+              "number": 8,
+              "stem": null,
+              "options": {
+                "A": "resemble",
+                "B": "influence",
+                "C": "favor",
+                "D": "surpass"
+              },
+              "answer": "A"
+            },
+            {
+              "number": 9,
+              "stem": null,
+              "options": {
+                "A": "again",
+                "B": "also",
+                "C": "instead",
+                "D": "thus"
+              },
+              "answer": "B"
+            },
+            {
+              "number": 10,
+              "stem": null,
+              "options": {
+                "A": "Meanwhile",
+                "B": "Furthermore",
+                "C": "Likewise",
+                "D": "Perhaps"
+              },
+              "answer": "D"
+            },
+            {
+              "number": 11,
+              "stem": null,
+              "options": {
+                "A": "about",
+                "B": "to",
+                "C": "from",
+                "D": "like"
+              },
+              "answer": "B"
+            },
+            {
+              "number": 12,
+              "stem": null,
+              "options": {
+                "A": "drive",
+                "B": "observe",
+                "C": "confuse",
+                "D": "limit"
+              },
+              "answer": "A"
+            },
+            {
+              "number": 13,
+              "stem": null,
+              "options": {
+                "A": "according to",
+                "B": "rather than",
+                "C": "regardless of",
+                "D": "along with"
+              },
+              "answer": "B"
+            },
+            {
+              "number": 14,
+              "stem": null,
+              "options": {
+                "A": "chances",
+                "B": "responses",
+                "C": "missions",
+                "D": "benefits"
+              },
+              "answer": "D"
+            },
+            {
+              "number": 15,
+              "stem": null,
+              "options": {
+                "A": "later",
+                "B": "slower",
+                "C": "faster",
+                "D": "earlier"
+              },
+              "answer": "C"
+            },
+            {
+              "number": 16,
+              "stem": null,
+              "options": {
+                "A": "forecast",
+                "B": "remember",
+                "C": "understand",
+                "D": "express"
+              },
+              "answer": "C"
+            },
+            {
+              "number": 17,
+              "stem": null,
+              "options": {
+                "A": "unpredictable",
+                "B": "contributory",
+                "C": "controllable",
+                "D": "disruptive"
+              },
+              "answer": "B"
+            },
+            {
+              "number": 18,
+              "stem": null,
+              "options": {
+                "A": "endeavor",
+                "B": "decision",
+                "C": "arrangement",
+                "D": "tendency"
+              },
+              "answer": "D"
+            },
+            {
+              "number": 19,
+              "stem": null,
+              "options": {
+                "A": "political",
+                "B": "religious",
+                "C": "ethnic",
+                "D": "economic"
+              },
+              "answer": "C"
+            },
+            {
+              "number": 20,
+              "stem": null,
+              "options": {
+                "A": "see",
+                "B": "show",
+                "C": "prove",
+                "D": "tell"
+              },
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "Section II Reading Comprehension — Part A",
+      "instructions": "Part A\nDirections:\nRead the following four texts. Answer the questions below each text by choosing A,\nB, C or D. Mark your answers on the ANSWER SHEET. (40 points)",
+      "score": 40,
+      "blocks": [
+        {
+          "subtype": "reading",
+          "title": "Text 1",
+          "passage": "King Juan Carlos of Spain once insisted “kings don’t abdicate, they die in\ntheir sleep.” But embarrassing scandals and the popularity of the republican left in\nthe recent Euro-elections have forced him to eat his words and stand down. So,\ndoes the Spanish crisis suggest that monarchy is seeing its last days? Does that\nmean the writing is on the wall for all European royals, with their magnificent\nuniforms and majestic lifestyles?\n\nThe Spanish case provides arguments both for and against monarchy. When\npublic opinion is particularly polarised, as it was following the end of the Franco\nregime, monarchs can rise above “mere” politics and “embody” a spirit of national\nunity.\n\nIt is this apparent transcendence of politics that explains monarchs’ continuing\npopularity as heads of state. And so, the Middle East excepted, Europe is the most\nmonarch-infested region in the world, with 10 kingdoms (not counting Vatican city\nand Andorra). But unlike their absolutist counterparts in the Gulf and Asia, most\nroyal families have survived because they allow voters to avoid the difficult search\nfor a non-controversial but respected public figure.\n\nEven so, kings and queens undoubtedly have a downside. Symbolic of\nnational unity as they claim to be, their very history – and sometimes the way they\nbehave today – embodies outdated and indefensible privileges and inequalities. At a\ntime when Thomas Piketty and other economists are warning of rising inequality\nand the increasing power of inherited wealth, it is bizarre that wealthy aristocratic\nfamilies should still be the symbolic heart of modern democratic states.\n\nThe most successful monarchies strive to abandon or hide their old aristocratic\nways. Princes and princesses have day-jobs and ride bicycles, not horses (or\nhelicopters). Even so, these are wealthy families who party with the international\n1%, and media intrusiveness makes it increasingly difficult to maintain the right\nimage.\n\nWhile Europe’s monarchies will no doubt be smart enough to survive for some\ntime to come, it is the British royals who have most to fear from the Spanish example.\nIt is only the Queen who has preserved the monarchy’s reputation with her\nrather ordinary (if well-heeled) granny style. The danger will come with Charles,\nwho has both an expensive taste of lifestyle and a pretty hierarchical view of the\nworld. He has failed to understand that monarchies have largely survived because\nthey provide a service –as non-controversial and non-political heads of state.\nCharles ought to know that as English history shows, it is kings, not republicans,\nwho are the monarchy’s worst enemies.",
+          "options": null,
+          "questions": [
+            {
+              "number": 21,
+              "stem": "According to the first two paragraphs, King Juan Carl of Spain",
+              "options": {
+                "A": "eased his relationship with his rivals.",
+                "B": "used to enjoy high public support.",
+                "C": "was unpopular among European royals.",
+                "D": "ended his reign in embarrassment."
+              },
+              "answer": "D"
+            },
+            {
+              "number": 22,
+              "stem": "Monarchs are kept as heads of state in Europe mostly",
+              "options": {
+                "A": "to give voters more public figures to look up to.",
+                "B": "to achieve a balance between tradition and reality.",
+                "C": "owing to their undoubted and respectable status.",
+                "D": "due to their everlasting political embodiment."
+              },
+              "answer": "C"
+            },
+            {
+              "number": 23,
+              "stem": "Which of the following is shown to be odd, according to Paragraph 4?",
+              "options": {
+                "A": "Aristocrats’ excessive reliance on inherited wealth.",
+                "B": "The role of the nobility in modern democracies.",
+                "C": "The simple lifestyle of the aristocratic families.",
+                "D": "The nobility’s adherence to their privileges."
+              },
+              "answer": "B"
+            },
+            {
+              "number": 24,
+              "stem": "The British royals “have most to fear” because Charles",
+              "options": {
+                "A": "fails to adapt himself to his future role.",
+                "B": "fails to change his lifestyle as advised.",
+                "C": "takes republicans as his potential allies.",
+                "D": "takes a tough line on political issues."
+              },
+              "answer": "A"
+            },
+            {
+              "number": 25,
+              "stem": "Which of the following is the best title of the text?",
+              "options": {
+                "A": "Carlos, Glory and Disgrace Combined",
+                "B": "Charles, Anxious to Succeed to the Throne",
+                "C": "Carlos, a Lesson for All European Monarchs",
+                "D": "Charles, Slow to React to the Coming Threats"
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "subtype": "reading",
+          "title": "Text 2",
+          "passage": "Just how much does the Constitution protect your digital data? The Supreme\nCourt will now consider whether police can search the contents of a mobile phone\nwithout a warrant if the phone is on or around a person during an arrest.\n\nCalifornia has asked the justices to refrain from a sweeping ruling, particularly\none that upsets the old assumption that authorities may search through the\npossessions of suspects at the time of their arrest. It is hard, the state argues, for\njudges to assess the implications of new and rapidly changing technologies.\n\nThe court would be recklessly modest if it followed California’s advice.\nEnough of the implications are discernable, even obvious, so that the justices can\nand should provide updated guidelines to police, lawyers and defendants.\n\nThey should start by discarding California’s lame argument that exploring the\ncontents of a smartphone – a vast storehouse of digital information – is similar to,\nsay, going through a suspect’s purse. The court has ruled that police don’t violate\nthe Fourth Amendment when they go through the wallet or pocketbook of an\narrestee without a warrant. But exploring one’s smartphone is more like entering\nhis or her home. A smartphone may contain an arrestee’s reading history, financial\nhistory, medical history and comprehensive records of recent correspondence. The\ndevelopment of “cloud computing”, meanwhile, has made that exploration so\nmuch the easier.\n\nAmericans should take steps to protect their digital privacy. But keeping\nsensitive information on these devices is increasingly a requirement of normal life.\nCitizens still have a right to expect private documents to remain private and\nprotected by the Constitution’s prohibition on unreasonable searches.\n\nAs so often is the case, stating that principle doesn’t ease the challenge of line-\ndrawing. In many cases, it would not be overly burdensome for authorities to obtain\na warrant to search through phone contents. They could still invalidate Fourth\nAmendment protections when facing severe, urgent circumstances, and they could\ntake reasonable measures to ensure that phone data are not erased or altered while\nwaiting for a warrant. The court, though, may want to allow room for police to cite\nsituations where they are entitled to more freedom.\n\nBut the justices should not swallow California’s argument whole. New,\ndisruptive technology sometimes demands novel applications of the Constitution’s\nprotections. Orin Kerr, a law professor, compares the explosion and accessibility\nof digital information in the 21st century with the establishment of automobile use\nas a virtual necessity of life in the 20th: The justices had to specify novel rules for\nthe new personal domain of the passenger car then; they must sort out how the\nFourth Amendment applies to digital information now.",
+          "options": null,
+          "questions": [
+            {
+              "number": 26,
+              "stem": "The Supreme Court will work out whether, during an arrest, it is legitimate to",
+              "options": {
+                "A": "prevent suspects from deleting their phone contents.",
+                "B": "search for suspects’ mobile phones without a warrant.",
+                "C": "check suspects’ phone contents without being authorized.",
+                "D": "prohibit suspects from using their mobile phones."
+              },
+              "answer": "C"
+            },
+            {
+              "number": 27,
+              "stem": "The author’s attitude toward California’s argument is one of",
+              "options": {
+                "A": "disapproval.",
+                "B": "indifference.",
+                "C": "tolerance.",
+                "D": "cautiousness."
+              },
+              "answer": "A"
+            },
+            {
+              "number": 28,
+              "stem": "The author believes that exploring one’s phone contents is comparable to",
+              "options": {
+                "A": "going through one’s wallet.",
+                "B": "handling one’s historical records.",
+                "C": "scanning one’s correspondences.",
+                "D": "getting into one’s residence."
+              },
+              "answer": "D"
+            },
+            {
+              "number": 29,
+              "stem": "In Paragraphs 5 and 6, the author shows his concern that",
+              "options": {
+                "A": "principles are hard to be clearly expressed.",
+                "B": "the court is giving police less room for action.",
+                "C": "phones are used to store sensitive information.",
+                "D": "citizens’ privacy is not effectively protected."
+              },
+              "answer": "D"
+            },
+            {
+              "number": 30,
+              "stem": "Orin Kerr’s comparison is quoted to indicate that",
+              "options": {
+                "A": "the Constitution should be implemented flexibly.",
+                "B": "principles of the Constitution should never be altered.",
+                "C": "California’s argument violates principles of the Constitution.",
+                "D": "new technology requires reinterpretation of the Constitution."
+              },
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "subtype": "reading",
+          "title": "Text 3",
+          "passage": "The journal Science is adding an extra round of statistical checks to its\npeer-review process, editor-in-chief Marcia McNutt announced today. The policy\nfollows similar efforts from other journals, after widespread concern that basic\nmistakes in data analysis are contributing to the irreproducibility of many published\nresearch findings.\n\n“ Readers must have confidence in the conclusions published in our journal,”\nwrites McNutt in an editorial. Working with the American Statistical Association, the\njournal has appointed seven experts to a statistics board of reviewing editors (SBoRE).\nManuscripts will be flagged up for additional scrutiny by the journal’s internal\neditors, or by its existing Board of Reviewing Editors or by outside peer reviewers.\nThe SBoRE panel will then find external statisticians to review these manuscripts.\n\nAsked whether any particular papers had impelled the change, McNutt said:\n“The creation of the ‘statistics board’ was motivated by concerns broadly with the\napplication of statistics and data analysis in scientific research and is part of\nScience’s overall drive to increase reproducibility in the research we publish.”\n\nGiovanni Parmigiani, a biostatistician at the Harvard School of Public Health,\na member of the SBoRE group, says he expects the board to “play primarily an\nadvisory role.” He agreed to join because he “found the foresight behind the\nestablishment of the SBoRE to be novel, unique and likely to have a lasting\nimpact. This impact will not only be through the publications in Science itself, but\nhopefully through a larger group of publishing places that may want to model\ntheir approach after Science.”\n\nJohn Ioannidis, a physician who studies research methodology, says that the\npolicy is “a most welcome step forward” and “long overdue”. “Most journals are\nweak in statistical review, and this damages the quality of what they publish. I\nthink that, for the majority of scientific papers nowadays, statistical review is\nmore essential than expert review,” he says, but he noted that biomedical journals\nsuch as Annals of Internal Medicine, the Journal of the American Medical\nAssociation and The Lancet pay strong attention to statistical review.\n\nProfessional scientists are expected to know how to analyse data, but\nstatistical errors are alarmingly common in published research, according to\nDavid Vaux, a cell biologist. Researchers should improve their standards, he wrote\nin 2012, but journals should also take a tougher line, “engaging reviewers who are\nstatistically literate and editors who can verify the process”. Vaux says that\nScience’s idea to pass some papers to statisticians “has some merit, but a\nweakness is that it relies on the board of reviewing editors to identify ‘the papers\nthat need scrutiny’ in the first place”.",
+          "options": null,
+          "questions": [
+            {
+              "number": 31,
+              "stem": "It can be learned from Paragraph 1 that",
+              "options": {
+                "A": "Science intends to simplify its peer-review process.",
+                "B": "journals are strengthening their statistical checks.",
+                "C": "few journals are blamed for mistakes in data analysis.",
+                "D": "lack of data analysis is common in research projects."
+              },
+              "answer": "B"
+            },
+            {
+              "number": 32,
+              "stem": "The phrase “flagged up” (Para. 2) is the closest in meaning to",
+              "options": {
+                "A": "found.",
+                "B": "revised.",
+                "C": "marked.",
+                "D": "stored."
+              },
+              "answer": "C"
+            },
+            {
+              "number": 33,
+              "stem": "Giovanni Parmigiani believes that the establishment of the SBoRE may",
+              "options": {
+                "A": "pose a threat to all its peers.",
+                "B": "meet with strong opposition.",
+                "C": "increase Science’s circulation.",
+                "D": "set an example for other journals."
+              },
+              "answer": "D"
+            },
+            {
+              "number": 34,
+              "stem": "David Vaux holds that what Science is doing now",
+              "options": {
+                "A": "adds to researchers’ workload.",
+                "B": "diminishes the role of reviewers.",
+                "C": "has room for further improvement.",
+                "D": "is to fail in the foreseeable future."
+              },
+              "answer": "C"
+            },
+            {
+              "number": 35,
+              "stem": "Which of the following is the best title of the text?",
+              "options": {
+                "A": "Science Joins Push to Screen Statistics in Papers",
+                "B": "Professional Statisticians Deserve More Respect",
+                "C": "Data Analysis Finds Its Way onto Editors’ Desks",
+                "D": "Statisticians Are Coming Back with Science"
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "subtype": "reading",
+          "title": "Text 4",
+          "passage": "Two years ago, Rupert Murdoch’s daughter, Elisabeth, spoke of the\n“unsettling dearth of integrity across so many of our institutions”. Integrity had\ncollapsed, she argued, because of a collective acceptance that the only “sorting\nmechanism” in society should be profit and the market. But “it’s us, human beings,\nwe the people who create the society we want, not profit.”\n\nDriving her point home, she continued: “It’s increasingly apparent that the\nabsence of purpose, of a moral language within government, media or business\ncould become one of the most dangerous goals for capitalism and freedom.” This\nsame absence of moral purpose was wounding companies such as News\nInternational, she thought, making it more likely that it would lose its way as it\nhad with widespread illegal telephone hacking.\n\nAs the hacking trial concludes – finding guilty one ex-editor of the News of the\nWorld, Andy Coulson, for conspiring to hack phones, and finding his predecessor,\nRebekah Brooks, innocent of the same charge – the wider issue of dearth of integrity\nstill stands. Journalists are known to have hacked the phones of up to 5,500 people.\nThis is hacking on an industrial scale, as was acknowledged by Glenn Mulcaire,\nthe man hired by the News of the World in 2001 to be the point person for phone\nhacking. Others await trial. This long story still unfolds.\n\nIn many respects, the dearth of moral purpose frames not only the fact of such\nwidespread phone hacking but the terms on which the trial took place. One of the\nastonishing revelations was how little Rebekah Brooks knew of what went on in\nher newsroom, how little she thought to ask and the fact that she never inquired\nhow the stories arrived. The core of her successful defence was that she knew\nnothing.\n\nIn today’s world, it has become normal that well-paid executives should not\nbe accountable for what happens in the organisations that they run. Perhaps we\nshould not be so surprised. For a generation, the collective doctrine has been that\nthe sorting mechanism of society should be profit. The words that have mattered\nare efficiency, flexibility, shareholder value, business-friendly, wealth generation,\nsales, impact and, in newspapers, circulation. Words degraded to the margin have\nbeen justice, fairness, tolerance, proportionality and accountability.\n\nThe purpose of editing the News of the World was not to promote reader\nunderstanding, to be fair in what was written or to betray any common humanity.\nIt was to ruin lives in the quest for circulation and impact. Ms Brooks may or may\nnot have had suspicions about how her journalists got their stories, but she asked\nno questions, gave no instructions – nor received traceable, recorded answers.",
+          "options": null,
+          "questions": [
+            {
+              "number": 36,
+              "stem": "According to the first two paragraphs, Elisabeth was upset by",
+              "options": {
+                "A": "the consequences of the current sorting mechanism.",
+                "B": "companies’ financial loss due to immoral practices.",
+                "C": "governmental ineffectiveness on moral issues.",
+                "D": "the wide misuse of integrity among institutions."
+              },
+              "answer": "A"
+            },
+            {
+              "number": 37,
+              "stem": "It can be inferred from Paragraph 3 that",
+              "options": {
+                "A": "Glenn Mulcaire may deny phone hacking as a crime.",
+                "B": "more journalists may be found guilty of phone hacking.",
+                "C": "Andy Coulson should be held innocent of the charge.",
+                "D": "phone hacking will be accepted on certain occasions."
+              },
+              "answer": "B"
+            },
+            {
+              "number": 38,
+              "stem": "The author believes that Rebekah Brooks’s defence",
+              "options": {
+                "A": "was hardly convincing.",
+                "B": "centered on trivial issues.",
+                "C": "revealed a cunning personality.",
+                "D": "was part of a conspiracy."
+              },
+              "answer": "A"
+            },
+            {
+              "number": 39,
+              "stem": "The author holds that the current collective doctrine shows",
+              "options": {
+                "A": "a marginalized lifestyle.",
+                "B": "unfair wealth distribution.",
+                "C": "generally distorted values.",
+                "D": "a rigid moral code."
+              },
+              "answer": "C"
+            },
+            {
+              "number": 40,
+              "stem": "Which of the following is suggested in the last paragraph?",
+              "options": {
+                "A": "The quality of writings is of primary importance.",
+                "B": "Moral awareness matters in editing a newspaper.",
+                "C": "Common humanity is central to news reporting.",
+                "D": "Journalists need stricter industrial regulations."
+              },
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "new_type",
+      "title": "Section II Reading Comprehension — Part B",
+      "instructions": "Part B\nDirections:\nIn the following text, some sentences have been removed. For Questions 41-45,\nchoose the most suitable one from the list A-G to fit into each of the numbered\nblanks. There are two extra choices, which do not fit in any of the blanks. Mark\nyour answers on the ANSWER SHEET. (10 points)",
+      "score": 10,
+      "blocks": [
+        {
+          "subtype": "gap_fill",
+          "title": null,
+          "passage": "How does your reading proceed? Clearly you try to comprehend, in the\nsense of identifying meanings for individual words and working out\nrelationships between them, drawing on your implicit knowledge of English\ngrammar. {{41}} You begin to infer a context\nfor the text, for instance by making decisions about what kind of speech event is\ninvolved: Who is making the utterance, to whom, when and where.\n\nThe ways of reading indicated here are without doubt kinds of comprehension.\nBut they show comprehension to consist not just of passive assimilation but of\nactive engagement in inference and problem-solving. You infer information you\nfeel the writer has invited you to grasp by presenting you with specific evidence\nand clues. {{42}}\n\nConceived in this way, comprehension will not follow exactly the same track\nfor each reader. What is in question is not the retrieval of an absolute, fixed or\n“true” meaning that can be read off and checked for accuracy, or some timeless\nrelation of the text to the world. {{43}}\n\nSuch background material inevitably reflects who we are. {{44}}\nThis doesn’t, however, make interpretation merely\nrelative or even pointless. Precisely because readers from different historical\nperiods, places and social experiences produce different but overlapping readings\nof the same words on the page– including for texts that engage with fundamental\nhuman concerns – debates about texts can play an important role in social discussion\nof beliefs and values.\n\nHow we read a given text also depends to some extent on our particular\ninterest in reading it. {{45}} Such dimensions\nof reading suggest – as others introduced later in the book will also do – that we\nbring an implicit（often unacknowledged）agenda to any act of reading. It doesn’t\nthen necessarily follow that one kind of reading is fuller, more advanced or more\nworthwhile than another. Ideally, different kinds of reading inform each other, and\nact as useful reference points for and counterbalances to one another. Together,\nthey make up the reading component of your overall literacy, or relationship to\nyour surrounding textual environment.",
+          "options": {
+            "A": "Are we studying that text and trying to respond in a way that fulfils the\nrequirement of a given course? Reading it simply for pleasure? Skimming it\nfor information? Ways of reading on a train or in bed are likely to differ\nconsiderably from reading in a seminar room.",
+            "B": "Factors such as the place and period in which we are reading, our gender,\nethnicity, age and social class will encourage us towards certain interpretations\nbut at the same time obscure or even close off others.",
+            "C": "If you are unfamiliar with words or idioms, you guess at their meaning, using\nclues presented in the context. On the assumption that they will become\nrelevant later, you make a mental note of discourse entities as well as possible\nlinks between them.",
+            "D": "In effect, you try to reconstruct the likely meanings or effects that any given\nsentence, image or reference might have had: These might be the ones the\nauthor intended.",
+            "E": "You make further inferences, for instance, about how the text may be\nsignificant to you, or about its validity – inferences that form the basis of a\npersonal response for which the author will inevitably be far less responsible.",
+            "F": "In plays, novels and narrative poems, characters speak as constructs created by\nthe author, not necessarily as mouthpieces for the author’s own thoughts.",
+            "G": "Rather, we ascribe meanings to texts on the basis of interaction between what\nwe might call textual and contextual material: between kinds of organization\nor patterning we perceive in a text’s formal structures (so especially its\nlanguage structures) and various kinds of background, social knowledge,\nbelief and attitude that we bring to the text."
+          },
+          "questions": [
+            {
+              "number": 41,
+              "stem": null,
+              "options": null,
+              "answer": "C"
+            },
+            {
+              "number": 42,
+              "stem": null,
+              "options": null,
+              "answer": "E"
+            },
+            {
+              "number": 43,
+              "stem": null,
+              "options": null,
+              "answer": "G"
+            },
+            {
+              "number": 44,
+              "stem": null,
+              "options": null,
+              "answer": "B"
+            },
+            {
+              "number": 45,
+              "stem": null,
+              "options": null,
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "translation",
+      "title": "Section II Reading Comprehension — Part C",
+      "instructions": "Directions:\nRead the following text carefully and then translate the underlined segments into\nChinese. Your translation should be written clearly on ANSWER SHEET. (10\npoints)",
+      "score": 10,
+      "blocks": [
+        {
+          "subtype": "translation_sentences",
+          "title": null,
+          "passage": "Within the span of a hundred years, in the seventeenth and early eighteenth centuries, a tide of emigration – one of the great folk wanderings of history – swept from Europe to America. (46) <u>This movement, driven by powerful and diverse motivations, built a nation out of a wilderness and, by its nature, shaped the character and destiny of an uncharted continent .</u>\n\n(47) <u>The United States is the product of two principal forces – the immigration of European peoples with their varied ideas, customs, and national characteristics and the impact of a new country which modified these traits.</u> Of necessity, colonial America was a projection of Europe. Across the Atlantic came successive groups of Englishmen, Frenchmen, Germans, Scots, Irishmen, Dutchmen, Swedes, and many others who attempted to transplant their habits and traditions to the new world. (48) <u>But the force of geographic conditions peculiar to America, the interplay of the varied national groups upon one another, and the sheer difficulty of maintaining old-world ways in a raw, new continent caused significant changes.</u> These changes were gradual and at first scarcely visible. But the result was a new social pattern which, although it resembled European society in many ways, had a character that was distinctly American.\n\n(49) <u>The first shiploads of immigrants bound for the territory which is now the United States crossed the Atlantic more than a hundred years after the 15th-and-16th-century explorations of North America.</u> In the meantime, thriving Spanish colonies had been established in Mexico, the West Indies, and South America. These travelers to North America came in small, unmercifully overcrowded craft. During their six- to twelve-week voyage, they survived on barely enough food allotted to them. Many of the ships were lost in storms, many passengers died of disease, and infants rarely survived the journey. Sometimes storms blew the vessels far off their course, and often calm brought unbearably long delay.\n\nTo the anxious travelers the sight of the American shore brought almost inexpressible relief. Said one recorder of events, “The air at twelve leagues’ distance smelt as sweet as a new-blown garden.” The colonists’ first glimpse of the new land was a sight of dense woods. (50) <u>The virgin forest with its richness and variety of trees was a real treasure-house which extended from Maine all the way down to Georgia.</u> Here was abundant fuel and lumber. Here was the raw material of houses and furniture, ships and potash, dyes and naval stores.",
+          "options": null,
+          "questions": [
+            {
+              "number": 46,
+              "stem": "This movement, driven by powerful and diverse motivations, built a nation out of a wilderness and, by its nature, shaped the character and destiny of an uncharted continent .",
+              "options": null,
+              "answer": null,
+              "reference": "在各种强大动机的推动下，这场迁移从荒野中造就了一个民族，并循其本质塑造了一片全新大陆的特点，决定了它的命运。"
+            },
+            {
+              "number": 47,
+              "stem": "The United States is the product of two principal forces – the immigration of European peoples with their varied ideas, customs, and national characteristics and the impact of a new country which modified these traits.",
+              "options": null,
+              "answer": null,
+              "reference": "合众国是两股主要力量作用的产物，一是具有不同思想、风俗和民族特点的欧洲各民族的迁入，二是一个新国家因改变了这些特性而产生的影响。"
+            },
+            {
+              "number": 48,
+              "stem": "But the force of geographic conditions peculiar to America, the interplay of the varied national groups upon one another, and the sheer difficulty of maintaining old-world ways in a raw, new continent caused significant changes.",
+              "options": null,
+              "answer": null,
+              "reference": "但是美洲特有地理条件的作用，不同族群间的相互影响，加上在一片荒蛮新大陆上维持旧大陆方式的巨大困难，所有这一切引起了意义深远的变化。"
+            },
+            {
+              "number": 49,
+              "stem": "The first shiploads of immigrants bound for the territory which is now the United States crossed the Atlantic more than a hundred years after the 15th-and-16th-century explorations of North America.",
+              "options": null,
+              "answer": null,
+              "reference": "在十五、十六世纪的北美大陆探险过去一百多年后，首批满载移民驶向今天合众国这片疆土的船只横穿过了大西洋。"
+            },
+            {
+              "number": 50,
+              "stem": "The virgin forest with its richness and variety of trees was a real treasure-house which extended from Maine all the way down to Georgia.",
+              "options": null,
+              "answer": null,
+              "reference": "郁郁葱葱、树种繁多的原始森林是一座从缅因一直向南绵延到佐治亚的天然宝库。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "writing",
+      "title": "Section III Writing — Part A",
+      "instructions": null,
+      "score": 10,
+      "blocks": [
+        {
+          "subtype": "writing",
+          "title": null,
+          "passage": null,
+          "options": null,
+          "questions": [
+            {
+              "number": 51,
+              "stem": "51. Directions:\nYou are going to host a club reading session. Write an email of about 100\nwords recommending a book to the club members.\nYou should state reasons for your recommendation.\nYou should write neatly on the ANSWER SHEET.\nDo not sign your own name at the end of the letter, use “Li Ming ” instead.\nDo not write the address. (10 points)",
+              "options": null,
+              "answer": null,
+              "score": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "writing",
+      "title": "Section III Writing — Part B",
+      "instructions": null,
+      "score": 20,
+      "blocks": [
+        {
+          "subtype": "writing",
+          "title": null,
+          "passage": null,
+          "options": null,
+          "questions": [
+            {
+              "number": 52,
+              "stem": "52. Directions:\nWrite an essay of 160-200 words based on the following picture. In your essay,\nyou should\n1）describe the picture briefly,\n2）interpret its intended meaning, and\n3）give your comments.\nYou should write neatly on ANSWER SHEET. (20 points)\n手机时代的聚会",
+              "options": null,
+              "answer": null,
+              "score": 20
+            }
+          ],
+          "images": [
+            "images/2015-1/2015-1-q52.jpg"
+          ]
+        }
+      ]
+    }
+  ]
+}
