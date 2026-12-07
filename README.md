@@ -1,6 +1,6 @@
 # 考研英语词频
 
-[打开词频页](https://uiber3015.github.io/kaoyan-english-wordfreq/)
+[打开词频页](https://uiber3015.github.io/KaoyanEnglishWordfreq/)
 
 1998-2026 年英语一、英语二真题。可以按年份、卷种、题型和词性筛选，点开一个单词，能看到它出现在哪一年的哪道题里。
 
